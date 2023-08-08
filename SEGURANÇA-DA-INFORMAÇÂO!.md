@@ -1,36 +1,20 @@
 ## linha comando linux
 
-# Comandos Básicos
+# Comandos Básico
 
-# cd [diretório]
+rusuário.
 
-Descrição
-Este comando permite ao usuário mudar o diretório de trabalho. A mudança de diretório pode ser feita de forma sequencial (de diretório pai para diretório filho ou vice-versa) ou pode ser feita de forma aleatória (de um diretório qualquer para outro diretório qualquer).
+*Para entrar em uma pasta: cd nome_da_pasta -exemplo- cd pasta_teste.
 
-Exemplos
-São exemplos de uso deste comando:
+*Para sair de uma pasta voltando para a pasta home: cd -exemplo- cd
 
-Para ir para o seu diretório home, digite
-cd
+*Para visualizar o conteúdo da pasta: ls -exemplo- is
 
-ou
+*Para copia arquivos: cp.
+exemplo- cp.
 
-cd ~/
+*Para criar uma pasta: mkdir nome da da pasta
+-exemplo-mkdir pasta_teste
 
-Para ir para o diretório raiz do Linux, digite
-cd /
-
-Para ir para um diretório filho do diretório atual, digite
-cd nome-do-diretório
-
-Para ir para o diretório pai do diretório atual, digite
-cd ..
-
-Para ir para um diretório do mesmo nível (diretório irmão) do diretório atual, digite
-cd ../nome-do-diretório
-
-Para voltar ao último diretório visitado antes do diretório atual, digite
-cd –
-
-você pode também fornecer o caminho completo do diretório para onde quer ir. Por exemplo,
-cd /usr/lib
+*Para mover uma pasta : mv (nome do arquivo e do diretório para onde deseja mover a pasta)
+-exemplo- mv arquivo_teste /pasta_teste
