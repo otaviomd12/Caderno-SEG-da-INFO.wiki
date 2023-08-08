@@ -2,8 +2,6 @@
 
 # Comandos Básico
 
-rusuário.
-
 *Para entrar em uma pasta: cd nome_da_pasta -exemplo- cd pasta_teste.
 
 *Para sair de uma pasta voltando para a pasta home: cd -exemplo- cd
