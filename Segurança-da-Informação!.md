@@ -1,1 +1,0 @@
-## Linha de comando Linux
